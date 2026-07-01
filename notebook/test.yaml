@@ -1,0 +1,11 @@
+lmin: 2
+nside: 128
+lmax: 256
+data_type: "maps" # "maps" or "alms"
+fwhm_out: 30.
+bring_to_common_resolution: True 
+nsim_start: 0 
+nsims: 10
+parallelize: False # 
+verbose: True
+path_outputs: '/global/homes/l/lonappan/scratch/LAT4SAT/isotropic_noise'
